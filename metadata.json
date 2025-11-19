@@ -1,0 +1,5 @@
+{
+  "name": "DriftLab: Genetic Drift Simulator",
+  "description": "An interactive, stepwise simulation to teach students about genetic drift, population genetics, and the founder effect.",
+  "requestFramePermissions": []
+}
